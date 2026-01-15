@@ -1,0 +1,62 @@
+.hero {
+  background-color: $primary-color;
+  color: $text-color-light;
+  display: flex;
+  justify-content: center;
+  flex-direction: column-reverse;
+  gap: 1em;
+  align-content: center;
+
+  .text-wrapper {
+    align-self: center;
+    padding: 2em;
+
+    h1 {
+      font-size: 4rem;
+      font-weight: 900;
+      color: $text-color-dark;
+      margin-bottom: 1rem;
+      line-height: 0.9;
+    }
+    p {
+      line-height: 1.5;
+      margin-bottom: 2rem;
+    }
+  }
+
+  img {
+    @include floating;
+    @include fade-in-down("img-animation");
+    align-self: center;
+    max-width: 90%;
+    border: 3px solid #e3d1f8;
+    margin-inline: 1em;
+  }
+}
+.btn {
+  @include btn;
+}
+
+.btns-wrapper {
+  display: flex;
+  gap: 1em;
+}
+
+@media screen and (min-width: 568px) {
+  .hero {
+    flex-direction: row;
+    gap: 3rem;
+
+    .text-wrapper {
+      width: 35%;
+    }
+  }
+}
+@media screen and (min-width: 1200px) {
+  img {
+    margin-bottom: -85px;
+  }
+  h1 {
+    font-size: 5rem;
+  }
+}

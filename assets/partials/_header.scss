@@ -1,0 +1,23 @@
+header {
+  background-color: $primary-color;
+  color: $text-color-light;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5em 2em;
+}
+
+.logo {
+  color: $text-color-dark;
+  font-size: 2em;
+  font-weight: 600;
+}
+
+nav ul {
+  display: flex;
+  gap: 1em;
+}
+
+nav ul li {
+  list-style: none;
+}

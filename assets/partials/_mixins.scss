@@ -1,0 +1,27 @@
+@mixin btn {
+  border: none;
+  padding: 1em 2em;
+  color: $text-color-light;
+  cursor: pointer;
+
+  &:hover {
+    font-weight: 600;
+  }
+}
+
+@mixin floating {
+  border-radius: 16px;
+  box-shadow: -7px 22px 23px -4px rgba(0, 0, 0, 0.38);
+}
+
+@mixin grid($items-per-line: 3, $gap: 1rem) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: $gap;
+
+  > * {
+    flex: 0 0 calc((100% - (#{$gap} * (#{$items-per-line} - 1))) / #{$items-per-line});
+    max-width: calc((100% - (#{$gap} * (#{$items-per-line} - 1))) / #{$items-per-line});
+  }
+}
