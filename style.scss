@@ -1,12 +1,30 @@
-@import "./partials/reset";
-@import "./partials/loops";
-@import "./partials/variables";
-@import "./partials/mixins";
-@import "./partials/animations";
-@import "./partials/header";
-@import "./partials/hero";
-@import "./partials/section";
+/* bootstrap customization imports */
+@import "./bootstrap/scss/functions";
+@import "./bootstrap/scss/variables";
 
-body {
-  font-family: Arial, Helvetica, sans-serif;
-}
+$new-font-sizes: (
+  7: $font-size-base * 0.95,
+  8: $font-size-base * 0.85,
+  9: $font-size-base * 0.75,
+  10: $font-size-base * 0.65,
+);
+
+$font-sizes: map-merge($font-sizes, $new-font-sizes);
+
+$new-border-widths: (
+  6: 6px,
+  7: 7px,
+  8: 8pc,
+  9: 9px,
+  10: 10px,
+);
+
+$border-widths: map-merge($border-widths, $new-border-widths);
+
+$btn-padding-x: 2.5rem;
+$btn-padding-y: 0.75rem;
+
+$grid-gutter-width: 0.5rem;
+$card-bg: $dark-bg-subtle-dark;
+
+@import "./bootstrap/scss/bootstrap";
